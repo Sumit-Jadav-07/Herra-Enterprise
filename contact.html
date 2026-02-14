@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Contact [Company Name] for inquiries about industrial fasteners, custom manufacturing, and quotes.">
+  <title>Contact Us - [Company Name]</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&family=Montserrat:wght@600;700;800&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+  <!-- Header / Navigation Bar -->
+  <header class="sticky-header">
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="logo">
+          <img src="https://via.placeholder.com/200x50?text=%5BCompany+Logo%5D" alt="[Company Name] Logo"
+            class="logo-img">
+        </div>
+        <ul class="nav-menu">
+          <li class="nav-item">
+            <a href="index.html" class="nav-link">Home</a>
+          </li>
+          <li class="nav-item">
+            <a href="about.html" class="nav-link">About Us</a>
+          </li>
+          <li class="nav-item">
+            <a href="products.html" class="nav-link">Products</a>
+          </li>
+          <li class="nav-item">
+            <a href="contact.html" class="nav-link active">Contact</a>
+          </li>
+          <li class="nav-item">
+            <a href="contact.html" class="nav-link cta-nav">Get a Quote</a>
+          </li>
+        </ul>
+        <div class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Page Hero Section -->
+  <section class="page-hero">
+    <div class="container">
+      <h1>Contact Us</h1>
+      <p>Get in touch with our team for inquiries, quotes, and custom solutions</p>
+    </div>
+  </section>
+
+  <!-- Main Contact Section -->
+  <section class="contact-main">
+    <div class="container">
+      <div class="contact-grid">
+        <!-- Contact Information -->
+        <div class="contact-info-section">
+          <h2>Contact Information</h2>
+
+          <div class="info-card">
+            <div class="info-icon">
+              <i class="fas fa-map-marker-alt"></i>
+            </div>
+            <div class="info-content">
+              <h3>Address</h3>
+              <p>[Street Address]<br>[City], [State] [Postal Code]<br>[Country]</p>
+            </div>
+          </div>
+
+          <div class="info-card">
+            <div class="info-icon">
+              <i class="fas fa-phone-alt"></i>
+            </div>
+            <div class="info-content">
+              <h3>Phone</h3>
+              <p>
+                <a href="tel:[Phone Number]">[Phone Number]</a><br>
+                <small>Available during business hours</small>
+              </p>
+            </div>
+          </div>
+
+          <div class="info-card">
+            <div class="info-icon">
+              <i class="fas fa-envelope"></i>
+            </div>
+            <div class="info-content">
+              <h3>Email</h3>
+              <p>
+                <a href="mailto:[Sales Email]">[Sales Email]</a><br>
+                <small>Sales & Inquiries</small>
+              </p>
+            </div>
+          </div>
+
+          <div class="info-card">
+            <div class="info-icon">
+              <i class="fas fa-clock"></i>
+            </div>
+            <div class="info-content">
+              <h3>Working Hours</h3>
+              <p>
+                Monday - Saturday: 9:00 AM - 7:00 PM<br>
+                Sunday: Closed<br>
+                <small>We typically respond within 24 hours</small>
+              </p>
+            </div>
+          </div>
+
+          <!-- Social Media -->
+          <div class="social-section">
+            <h3>Follow Us</h3>
+            <div class="social-links">
+              <a href="https://www.linkedin.com/company/[Company-Linkedin]" target="_blank" class="social-link"
+                title="LinkedIn">
+                <i class="fab fa-linkedin"></i>
+              </a>
+              <a href="https://www.facebook.com/[Company-Facebook]" target="_blank" class="social-link"
+                title="Facebook">
+                <i class="fab fa-facebook"></i>
+              </a>
+              <a href="https://www.instagram.com/[Company-Instagram]" target="_blank" class="social-link"
+                title="Instagram">
+                <i class="fab fa-instagram"></i>
+              </a>
+              <a href="https://twitter.com/[Company-Twitter]" target="_blank" class="social-link" title="Twitter">
+                <i class="fab fa-twitter"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="contact-form-section">
+          <h2>Send us a Message</h2>
+          <form id="contactForm" class="contact-form">
+            <div class="form-group">
+              <label for="name">Full Name *</label>
+              <input type="text" id="name" name="name" required>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email Address *</label>
+              <input type="email" id="email" name="email" required>
+            </div>
+
+            <div class="form-group">
+              <label for="company">Company Name</label>
+              <input type="text" id="company" name="company">
+            </div>
+
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone">
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Subject *</label>
+              <select id="subject" name="subject" required>
+                <option value="">Select a subject</option>
+                <option value="general-inquiry">General Inquiry</option>
+                <option value="quote-request">Quote Request</option>
+                <option value="custom-manufacturing">Custom Manufacturing</option>
+                <option value="product-info">Product Information</option>
+                <option value="technical-support">Technical Support</option>
+                <option value="bulk-order">Bulk Order</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message *</label>
+              <textarea id="message" name="message" rows="6" required></textarea>
+            </div>
+
+            <div class="form-group">
+              <label for="file-upload">Attach Files (Drawings, Specifications)</label>
+              <input type="file" id="file-upload" name="file-upload" accept=".pdf,.doc,.docx,.dwg,.jpg,.png,.xlsx"
+                multiple>
+              <small>Accepted formats: PDF, DOC, DOCX, DWG, JPG, PNG, XLSX (Max 10MB total)</small>
+            </div>
+
+            <button type="submit" class="btn btn-primary-large">Send Message</button>
+            <p class="form-note">We typically respond within 24 hours during business hours.</p>
+          </form>
+          <div id="form-response" class="form-response"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Map Section -->
+  <section class="map-section">
+    <h2>Our Location</h2>
+    <div class="map-container">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3500.0!2d[Longitude]!3d[Latitude]!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2z[Company%20Name]!5e0!3m2!1sen!2s[Country%20Code]!4v1234567890"
+        width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+    <p class="map-note">Note: Embed actual Google Maps after replacing coordinates with your actual location</p>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="faq-section">
+    <div class="container">
+      <h2 class="section-title">Frequently Asked Questions</h2>
+      <div class="faq-grid">
+        <div class="faq-item">
+          <h3>How long does it take to receive a quote?</h3>
+          <p>We aim to provide quotes within 24-48 hours of receiving your inquiry. For complex custom orders, we may
+            require additional time for detailed analysis.</p>
+        </div>
+        <div class="faq-item">
+          <h3>What is your minimum order quantity?</h3>
+          <p>Minimum order quantities vary depending on the product and specification. Please contact our sales team for
+            details specific to your requirements.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Do you offer sample orders?</h3>
+          <p>Yes, we can provide samples for evaluation. Please reach out to discuss sample availability and any
+            associated costs.</p>
+        </div>
+        <div class="faq-item">
+          <h3>What payment methods do you accept?</h3>
+          <p>We accept bank transfers, letters of credit (L/C), and other standard payment methods. Payment terms are
+            negotiable based on order volume and customer relationship.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Do you provide technical support?</h3>
+          <p>Yes, our technical team can assist with product selection, specification clarification, and application
+            guidance. Contact us for technical consultation.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Can you manufacture custom fasteners?</h3>
+          <p>Absolutely! We specialize in custom manufacturing. Send us your drawings and specifications, and our
+            engineering team will work with you to develop the perfect solution.</p>
+        </div>
+        <div class="faq-item">
+          <h3>What certifications do your products have?</h3>
+          <p>Our products are ISO 9001 and IATF 16949 certified. We comply with international standards including ISO,
+            DIN, and customer-specific requirements.</p>
+        </div>
+        <div class="faq-item">
+          <h3>How is quality assured?</h3>
+          <p>We maintain strict quality control through material testing, process monitoring, final inspection, and
+            comprehensive documentation. Each shipment includes test certificates.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter Section -->
+  <section class="newsletter-section">
+    <div class="container">
+      <h2>Stay Updated</h2>
+      <p>Subscribe to our newsletter for product updates, industry insights, and exclusive offers.</p>
+      <form id="newsletterForm" class="newsletter-form">
+        <input type="email" placeholder="Enter your email address" required>
+        <button type="submit" class="btn btn-accent">Subscribe</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h4>[Company Name]</h4>
+          <p>Leading manufacturer of precision industrial fasteners serving automotive, construction, and industrial
+            sectors.</p>
+          <div class="social-icons">
+            <a href="https://www.linkedin.com/company/[Company-Linkedin]" target="_blank" title="LinkedIn">
+              <i class="fab fa-linkedin"></i>
+            </a>
+            <a href="https://www.facebook.com/[Company-Facebook]" target="_blank" title="Facebook">
+              <i class="fab fa-facebook"></i>
+            </a>
+          </div>
+        </div>
+        <div class="footer-section">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4>Contact Info</h4>
+          <p><strong>Address:</strong> [Street Address], [City], [State] [Postal Code], [Country]</p>
+          <p><strong>Phone:</strong> [Phone Number]</p>
+          <p><strong>Email:</strong> [Sales Email]</p>
+          <p><strong>Working Hours:</strong> Mon-Sat: 9:00 AM - 7:00 PM | Sunday: Closed</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; [Year] [Company Name]. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
